@@ -1,0 +1,186 @@
+/* Registration.css - Vibrant, bold, modern pastel (non-boring version) */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.form-wrapper {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #fff5f8 0%, #f8fff5 50%, #f5f8ff 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+.form-container {
+  background: #fffefb;
+  border-radius: 24px;
+  border: 1px solid #ffd1dc;
+  box-shadow: 
+    0 25px 60px rgba(255, 105, 180, 0.18),
+    0 12px 30px rgba(173, 216, 230, 0.14),
+    inset 0 3px 10px rgba(255, 255, 255, 0.65);
+  padding: 3.2rem 3rem;
+  width: 100%;
+  max-width: 580px;
+  animation: cardFloat 1.3s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes cardFloat {
+  0% { opacity: 0; transform: translateY(60px) scale(0.94); }
+  100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.form-container:hover {
+  transform: translateY(-14px);
+  box-shadow: 0 40px 80px rgba(255, 105, 180, 0.28);
+}
+
+.form-title {
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+  font-size: 2.8rem;
+  font-weight: 800;
+  background: linear-gradient(90deg, #ff758c, #a78bfa, #4ade80);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 2.8rem;
+  letter-spacing: -0.6px;
+  animation: titleShimmer 4s ease-in-out infinite alternate;
+}
+
+@keyframes titleShimmer {
+  0% { text-shadow: 0 4px 14px rgba(255, 117, 140, 0.4); }
+  100% { text-shadow: 0 8px 28px rgba(167, 139, 250, 0.6); }
+}
+
+.form-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.form-table tr {
+  height: 72px;
+  border-bottom: 3px solid #ffe4e9;
+}
+
+.form-table tr:last-child {
+  border-bottom: none;
+  height: auto;
+}
+
+.form-table td {
+  padding: 0 18px;
+  vertical-align: middle;
+}
+
+.form-table .label-cell {
+  width: 160px;
+  text-align: left;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  color: #3a1f5c;
+  font-size: 1.15rem;
+}
+
+.form-table input {
+  width: 340px;
+  height: 50px;
+  padding: 0 20px;
+  border: 2px solid #ffc2d4;
+  border-radius: 14px;
+  font-size: 1.1rem;
+  color: #2d0f4a;
+  background: #fff;
+  transition: all 0.3s ease;
+}
+
+.form-table input:focus {
+  border-color: #ff758c;
+  box-shadow: 0 0 0 16px rgba(255, 117, 140, 0.25);
+  transform: scale(1.03) translateY(-2px);
+}
+
+.form-table input::placeholder {
+  color: #b08ab8;
+  opacity: 0.75;
+}
+
+.btn-group td {
+  padding: 40px 18px 28px;
+  text-align: center;
+}
+
+.btn-group button {
+  width: 170px;
+  height: 56px;
+  margin: 0 24px;
+  border: none;
+  border-radius: 14px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.btn-primary {
+  background: linear-gradient(90deg, #ff758c, #c084fc);
+  color: white;
+  box-shadow: 0 10px 28px rgba(255, 117, 140, 0.4);
+}
+
+.btn-primary:hover:not(:disabled) {
+  transform: translateY(-5px) scale(1.06);
+  box-shadow: 0 26px 40px rgba(246, 87, 113, 0.55);
+  background: linear-gradient(90deg, #ff9aac, #d7aefb);
+}
+
+.btn-primary:disabled {
+  background: linear-gradient(90deg, #d4b5c8, #d9bce8);
+  color: #a08ab0;
+  cursor: not-allowed;
+  box-shadow: 0 10px 28px rgba(212, 181, 200, 0.2);
+  opacity: 0.6;
+}
+
+.btn-secondary {
+  background: linear-gradient(90deg, #b9fbc8, #ffd3e8);
+  color: #2d0f4a;
+  box-shadow: 0 10px 28px rgba(185, 251, 200, 0.35);
+}
+
+.btn-secondary:hover:not(:disabled) {
+  transform: translateY(-5px) scale(1.06);
+  box-shadow: 0 16px 40px rgba(185, 251, 200, 0.5);
+  background: linear-gradient(90deg, #d4ffdd, #ffe0f0);
+}
+
+.btn-secondary:disabled {
+  background: #e0e0e8;
+  color: #a08ab0;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.form-table tr:last-of-type td {
+  text-align: center;
+  padding: 24px 18px;
+  color: #6b4a8a;
+  font-style: italic;
+  font-size: 1.05rem;
+}
+
+/* Mobile */
+@media (max-width: 620px) {
+  .form-container { padding: 2.5rem 2rem; }
+  .form-title { font-size: 2.3rem; }
+  .form-table .label-cell { width: auto; padding-bottom: 10px; }
+  .form-table td { display: block; padding: 12px 10px; }
+  .form-table input { width: 100%; }
+  .btn-group button { width: 48%; margin: 12px 6px; }
+}
